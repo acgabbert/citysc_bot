@@ -39,8 +39,7 @@ USER 1000
 COPY --chown=1000:1000 requirements.txt .
 RUN pip install --user --no-cache-dir -r requirements.txt
 
-# Install Playwright and browser as botuser
-RUN pip install --user playwright
+# Install the Playwright browser (playwright itself is pinned in requirements.txt)
 ENV PATH="/home/botuser/.local/bin:${PATH}"
 RUN playwright install chromium
 
