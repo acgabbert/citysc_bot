@@ -1,3 +1,5 @@
+name: citysc_bot
+
 services:
   citysc_bot:
     build: .
