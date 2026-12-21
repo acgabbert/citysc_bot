@@ -3,6 +3,7 @@ FROM python:3.13-slim-bookworm
 # Install system dependencies as root
 RUN apt-get update && apt-get install -y \
     wget \
+    libatomic1 \
     unzip \
     chromium \
     chromium-driver \
