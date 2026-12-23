@@ -10,4 +10,4 @@ schedule
 selenium
 praw
 bs4
-playwright
+playwright==1.66.1
